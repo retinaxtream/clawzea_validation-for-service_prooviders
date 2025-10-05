@@ -1,5 +1,5 @@
 // IMPORTANT: Replace this with your actual Google Form URL and entry ID
-const GOOGLE_FORM_URL = 'https://forms.gle/57kGSZ9X7ibLWRo7A';
+const GOOGLE_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSctyC2L1co7pCAMjJ1uOwbKQ33_x4-HnsQKyXzBZiPaAqdGgw/viewform?usp=dialog';
 const EMAIL_ENTRY_ID = 'entry.1884265043'; 
 
 // Smooth scrolling for navigation links
